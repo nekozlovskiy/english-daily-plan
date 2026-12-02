@@ -23,10 +23,33 @@
     details { margin-bottom: .65rem; background: #fff; border: 1px solid #aebfb3; border-radius: .75rem; }
     summary { cursor: pointer; min-height: 48px; display: list-item; padding: .8rem 1rem; box-sizing: border-box; font-weight: 650; }
     output { float: right; font-size: .9rem; font-variant-numeric: tabular-nums; color: #34574b; }
-    .task { display: flex; align-items: flex-start; gap: .8rem; cursor: pointer; padding: 1rem; border-top: 1px solid #dfe9e2; }
     input { width: 1.25rem; height: 1.25rem; flex-shrink: 0; margin: .15rem 0 0; accent-color: #256548; }
     small { margin-left: .35rem; font-size: .85rem; font-weight: 500; color: #34574b; }
-    .instruction { display: block; margin-top: .25rem; }
+
+    .lesson > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; }
+    .lesson > summary time { flex: 0 0 4.65rem; }
+    .lesson > summary strong { flex: 1 1 10rem; }
+    .lesson > summary output { float: none; margin-left: auto; }
+    .lesson[open] > summary { background: #f3f8f4; border-radius: .75rem .75rem 0 0; }
+    .lesson-block { padding: .8rem 1rem 1rem; border-top: 1px solid #dfe9e2; }
+    h3 { margin: .25rem 0 .7rem; font-size: 1.15rem; }
+    ol, ul { padding-inline-start: 1.5rem; }
+    li + li { margin-top: .4rem; }
+    .vocabulary { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: .45rem .75rem; }
+    dt { font-weight: 650; }
+    dd { margin: 0; }
+    .reveal { margin: .55rem 0; background: #f7faf7; }
+    .reveal p { padding: 0 1rem .7rem; }
+    .reveal ol { margin: .2rem 1rem .75rem; }
+    .reveal summary { padding: .7rem .75rem; }
+    .completion { display: inline-flex; min-height: 44px; align-items: center; gap: .65rem; cursor: pointer; margin-top: .45rem; }
+    .completion input { margin: 0; }
+    audio { display: block; width: min(100%, 28rem); margin: .7rem 0 .45rem; }
+    .audio-note { font-size: .9rem; }
+    .sentence-starters { color: #34574b; }
+    textarea { display: block; box-sizing: border-box; width: 100%; padding: .6rem; margin-top: .3rem; font: inherit; color: inherit; border: 1px solid #76968a; border-radius: .5rem; resize: vertical; }
+    #first-answer { white-space: pre-wrap; overflow-wrap: anywhere; }
+
     :focus-visible { outline: 3px solid #175941; outline-offset: 3px; }
   </style>
 </head>
@@ -35,166 +58,411 @@
     <header>
       <p>2–8 декабря 2026</p>
       <h1>Английский каждый день</h1>
-      <p>60 минут в день. Выбери короткое видео или подкаст по теме занятия. Отметки сохраняются в этом браузере, если он разрешает хранение данных.</p>
+      <p>60 минут в день. Открой дату, пройди три блока и отмечай выполненное. Ответы и отметки сохраняются в этом браузере.</p>
       <nav aria-label="Быстрые ссылки">
         <a id="today" href="#2026-12-02">К занятиям</a>
-        <a href="https://nekozlovskiy.github.io/ml-english/">Открыть Grady</a>
+
       </nav>
     </header>
 
-    <details id="2026-12-02">
-      <summary><time datetime="2026-12-02">Ср 2.12</time><output>0 / 60 мин</output></summary>
-      
-        <label class="task">
+
+    <details class="lesson" id="2026-12-02">
+      <summary><time datetime="2026-12-02">Ср 2.12</time><strong>Обычный будний день</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения и закрой переводы рукой или прокруткой. Вставь выражения в предложения, затем открой ответы. Придумай по одному своему примеру для каждого выражения и произнеси их вслух. В конце попробуй восстановить все три выражения по памяти.</p>
+        <dl class="vocabulary">
+          <dt lang="en">commute</dt><dd>дорога на работу или учёбу</dd><dt lang="en">head out</dt><dd>выходить из дома</dd><dt lang="en">make time for</dt><dd>находить время на что-то</dd>
+        </dl>
+        <ol lang="en"><li>At eight, I ___ for work.</li><li>I listen to a podcast on my ___.</li><li>On busy days, I ___ ten minutes for English.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>head out</li><li>commute</li><li>make time</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-02-20" data-minutes="20">
-          <span><strong>Упражнения или чтение <small>20 мин</small></strong>
-            <span class="instruction">Grady → Workplace English → «Стендап и статусы». Выбери три выражения.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Ср 2.12">
+          <source src="audio/2026-12-02.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-02.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Выбери два предложения и запиши их под диктовку, ставя паузу после каждого. Затем открой текст, проверь слова и повтори предложения вслух вместе с записью.</li>
+          <li>Закрой текст и перескажи услышанное в трёх предложениях. После этого открой ответы и проверь детали.</li>
+        </ol>
+        <ol lang="en"><li>What does the speaker do on the train?</li><li>Why does the speaker sometimes bring a sandwich?</li><li>What changes when the speaker is tired?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">I usually leave home at eight. My commute takes about forty minutes, so I listen to something on the train. On Tuesdays, I have a class before work. I grab lunch near the office if I have time, but on busy days I bring a sandwich from home. I get back around seven. After dinner, I try to study for half an hour. If I&#x27;m too tired, I only review a few words. On Saturdays, my classes finish at noon, and I finally have time to go for a walk.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>The speaker listens to something.</li><li>On busy days there may be little time for lunch.</li><li>The speaker only reviews a few words.</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-02-25" data-minutes="25">
-          <span><strong>Аудирование <small>25 мин</small></strong>
-            <span class="instruction">Послушай короткое интервью или рассказ о распорядке дня. После первого прослушивания сформулируй главную мысль, после второго запиши две детали.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>What does a typical weekday look like for you?</strong></p>
+        <p>Назови время, одно занятие в дороге и одно занятие вечером. Сохрани этот ответ, чтобы повторить его 8 декабря.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">I usually … / On the way to …, I … / In the evening, I try to …</p>
+        <label for="2026-12-02-answer">Мой ответ</label>
+        <textarea id="2026-12-02-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
           <input type="checkbox" id="2026-12-02-15" data-minutes="15">
-          <span><strong>Свой ответ <small>15 мин</small></strong>
-            <span class="instruction">Расскажи, как проходит твой обычный будний день. Запиши 60 секунд или напиши 5–6 предложений. Сохрани этот первый ответ.</span>
-          </span>
+          Блок пройден
         </label>
+      </section>
     </details>
-    <details id="2026-12-03">
-      <summary><time datetime="2026-12-03">Чт 3.12</time><output>0 / 60 мин</output></summary>
-      
-        <label class="task">
+
+    <details class="lesson" id="2026-12-03">
+      <summary><time datetime="2026-12-03">Чт 3.12</time><strong>Вежливые просьбы</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения и закрой переводы рукой или прокруткой. Вставь выражения в предложения, затем открой ответы. Придумай по одному своему примеру для каждого выражения и произнеси их вслух. В конце попробуй восстановить все три выражения по памяти.</p>
+        <dl class="vocabulary">
+          <dt lang="en">clarify</dt><dd>уточнить</dd><dt lang="en">by Friday</dt><dd>к пятнице, не позднее пятницы</dd><dt lang="en">does that work for you?</dt><dd>тебе это подходит?</dd>
+        </dl>
+        <ol lang="en"><li>Could you ___ what we need to send?</li><li>Can I send it ___ Friday?</li><li>I can call tomorrow. ___?</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>clarify</li><li>by</li><li>Does that work for you</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-03-20" data-minutes="20">
-          <span><strong>Упражнения или чтение <small>20 мин</small></strong>
-            <span class="instruction">Grady → Workplace English → «Просьбы и коммуникация». Выпиши две вежливые просьбы.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Чт 3.12">
+          <source src="audio/2026-12-03.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-03.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Выбери два предложения и запиши их под диктовку, ставя паузу после каждого. Затем открой текст, проверь слова и повтори предложения вслух вместе с записью.</li>
+          <li>Закрой текст и перескажи услышанное в трёх предложениях. После этого открой ответы и проверь детали.</li>
+        </ol>
+        <ol lang="en"><li>What information does the speaker need?</li><li>Why does the speaker ask for more time?</li><li>What is the alternative plan?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">Hi, Alex. Could you clarify which file we need to send before the seminar? The instructions mention a short summary, but I can&#x27;t find a template. Also, would it be possible to send it by Friday? I&#x27;m working late tomorrow and won&#x27;t have time to finish it in the evening. If Friday is too late, I can send a draft tomorrow morning and add the last example after class. Please let me know which option works better for you. Thanks for your help.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>Which file to send for the seminar.</li><li>The speaker is working late tomorrow.</li><li>Send a draft tomorrow morning and add the last example after class.</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-03-25" data-minutes="25">
-          <span><strong>Аудирование <small>25 мин</small></strong>
-            <span class="instruction">Послушай диалог, в котором кто-то просит помочь или уточняет детали. Заметь, как собеседник отвечает.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Write a polite message to a classmate and another one to a colleague.</strong></p>
+        <p>В первом сообщении уточни задание к семинару. Во втором спроси, можно ли сдать рабочую задачу к пятнице. Предложи запасной вариант.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">Could you clarify …? / Would it be possible to …? / If that is too late, I can …</p>
+        <label for="2026-12-03-answer">Мой ответ</label>
+        <textarea id="2026-12-03-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
           <input type="checkbox" id="2026-12-03-15" data-minutes="15">
-          <span><strong>Свой ответ <small>15 мин</small></strong>
-            <span class="instruction">Напиши два коротких сообщения. В первом уточни задание к семинару, во втором спроси коллегу о сроке.</span>
-          </span>
+          Блок пройден
         </label>
+      </section>
     </details>
-    <details id="2026-12-04">
-      <summary><time datetime="2026-12-04">Пт 4.12</time><output>0 / 60 мин</output></summary>
-      
-        <label class="task">
+
+    <details class="lesson" id="2026-12-04">
+      <summary><time datetime="2026-12-04">Пт 4.12</time><strong>Мнение и рекомендация</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения и закрой переводы рукой или прокруткой. Вставь выражения в предложения, затем открой ответы. Придумай по одному своему примеру для каждого выражения и произнеси их вслух. В конце попробуй восстановить все три выражения по памяти.</p>
+        <dl class="vocabulary">
+          <dt lang="en">give it a try</dt><dd>попробовать</dd><dt lang="en">worth it</dt><dd>стоит потраченных усилий или денег</dd><dt lang="en">the main drawback</dt><dd>главный недостаток</dd>
+        </dl>
+        <ol lang="en"><li>If you&#x27;re curious, ___ a try.</li><li>It&#x27;s expensive, but I think it&#x27;s ___.</li><li>The main ___ is that it closes early.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>give it</li><li>worth it</li><li>drawback</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-04-20" data-minutes="20">
-          <span><strong>Упражнения или чтение <small>20 мин</small></strong>
-            <span class="instruction">Прочитай короткий текст по своему интересу. Выбери три фразы, которые применил бы сам.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Пт 4.12">
+          <source src="audio/2026-12-04.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-04.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Выбери два предложения и запиши их под диктовку, ставя паузу после каждого. Затем открой текст, проверь слова и повтори предложения вслух вместе с записью.</li>
+          <li>Закрой текст и перескажи услышанное в трёх предложениях. После этого открой ответы и проверь детали.</li>
+        </ol>
+        <ol lang="en"><li>Why did the friend recommend the café?</li><li>What did the speaker like most?</li><li>Who might prefer the place inside the station?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">Last month, I tried a small café near the station. A friend recommended it because it&#x27;s quiet and there are plenty of seats. I thought the coffee was good, but the best part was being able to read for twenty minutes without anyone rushing me. The main drawback is that it closes early, so it isn&#x27;t a great choice after work. I would recommend it to someone who has a little time before class. If you only need a quick coffee, the place inside the station is probably more convenient.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>It&#x27;s quiet and has plenty of seats.</li><li>Reading without being rushed.</li><li>Someone who only needs a quick coffee.</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-04-25" data-minutes="25">
-          <span><strong>Аудирование <small>25 мин</small></strong>
-            <span class="instruction">Послушай фрагмент по той же теме. Перескажи одну мысль по памяти и проверь её по субтитрам.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Would you recommend a place, app or book you’ve tried recently?</strong></p>
+        <p>Дай рекомендацию, объясни причину, приведи пример и назови одно ограничение.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">I’d recommend … because … / For example, … / The main drawback is …</p>
+        <label for="2026-12-04-answer">Мой ответ</label>
+        <textarea id="2026-12-04-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
           <input type="checkbox" id="2026-12-04-15" data-minutes="15">
-          <span><strong>Свой ответ <small>15 мин</small></strong>
-            <span class="instruction">Ответь на вопрос «Would you recommend it? Why?» Дай мнение, причину и пример.</span>
-          </span>
+          Блок пройден
         </label>
+      </section>
     </details>
-    <details id="2026-12-05">
-      <summary><time datetime="2026-12-05">Сб 5.12</time><output>0 / 60 мин</output></summary>
-      
-        <label class="task">
+
+    <details class="lesson" id="2026-12-05">
+      <summary><time datetime="2026-12-05">Сб 5.12</time><strong>Рассказ о своём опыте</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения и закрой переводы рукой или прокруткой. Вставь выражения в предложения, затем открой ответы. Придумай по одному своему примеру для каждого выражения и произнеси их вслух. В конце попробуй восстановить все три выражения по памяти.</p>
+        <dl class="vocabulary">
+          <dt lang="en">set out to</dt><dd>поставить себе цель что-то сделать</dd><dt lang="en">run into</dt><dd>столкнуться с</dd><dt lang="en">figure out</dt><dd>разобраться, как что-то сделать</dd>
+        </dl>
+        <ol lang="en"><li>I ___ to build a website.</li><li>We ___ a problem with the data.</li><li>I had to ___ how to finish on time.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>set out</li><li>ran into</li><li>figure out</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-05-20" data-minutes="20">
-          <span><strong>Упражнения или чтение <small>20 мин</small></strong>
-            <span class="instruction">Grady → Interview English → «Рассказ о своём опыте». Найди две фразы для описания действий и результата.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Сб 5.12">
+          <source src="audio/2026-12-05.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-05.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Выбери два предложения и запиши их под диктовку, ставя паузу после каждого. Затем открой текст, проверь слова и повтори предложения вслух вместе с записью.</li>
+          <li>Закрой текст и перескажи услышанное в трёх предложениях. После этого открой ответы и проверь детали.</li>
+        </ol>
+        <ol lang="en"><li>What problem did the speaker run into?</li><li>What did the classmates need?</li><li>What was the result of simplifying the site?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">I set out to build a simple website for a university project. At first, I wanted to add a map, a search box, and a long list of filters. Then I ran into a problem: most of the data was missing, and I only had one weekend left. I asked two classmates what they would actually use. Both said they just wanted to find opening hours quickly. So I simplified the site and put the hours on the first screen. In the end, we finished on time, and the final version was easier to use.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>Most of the data was missing and there was only one weekend left.</li><li>They wanted to find opening hours quickly.</li><li>The group finished on time and the site was easier to use.</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-05-25" data-minutes="25">
-          <span><strong>Аудирование <small>25 мин</small></strong>
-            <span class="instruction">Послушай рассказ человека о проекте или хобби. Отметь, как он описывает начало, трудность и результат.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Tell me about a project you worked on.</strong></p>
+        <p>Выбери проект по учёбе, работе или хобби. Опиши цель, одну трудность, своё действие и результат.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">I set out to … / I ran into … / So I decided to … / In the end, …</p>
+        <label for="2026-12-05-answer">Мой ответ</label>
+        <textarea id="2026-12-05-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
           <input type="checkbox" id="2026-12-05-15" data-minutes="15">
-          <span><strong>Свой ответ <small>15 мин</small></strong>
-            <span class="instruction">Расскажи за минуту о своём проекте или занятии. Используй схему «что хотел сделать → что сделал → что получилось».</span>
-          </span>
+          Блок пройден
         </label>
+      </section>
     </details>
-    <details id="2026-12-06">
-      <summary><time datetime="2026-12-06">Вс 6.12</time><output>0 / 60 мин</output></summary>
-      
-        <label class="task">
+
+    <details class="lesson" id="2026-12-06">
+      <summary><time datetime="2026-12-06">Вс 6.12</time><strong>Повторение недели</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения и закрой переводы рукой или прокруткой. Вставь выражения в предложения, затем открой ответы. Придумай по одному своему примеру для каждого выражения и произнеси их вслух. В конце попробуй восстановить все три выражения по памяти.</p>
+        <dl class="vocabulary">
+          <dt lang="en">make progress</dt><dd>улучшать результат, продвигаться</dd><dt lang="en">pick up</dt><dd>подхватить слово или навык</dd><dt lang="en">stick with</dt><dd>продолжать придерживаться выбранного способа</dd>
+        </dl>
+        <ol lang="en"><li>I want to ___ before my next class.</li><li>I ___ a useful phrase while listening.</li><li>This routine works, so I&#x27;ll ___ it.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>make progress</li><li>picked up</li><li>stick with</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-06-20" data-minutes="20">
-          <span><strong>Упражнения или чтение <small>20 мин</small></strong>
-            <span class="instruction">Повтори восемь фраз за неделю. Для четырёх придумай собственные примеры.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Вс 6.12">
+          <source src="audio/2026-12-06.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-06.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Выбери два предложения и запиши их под диктовку, ставя паузу после каждого. Затем открой текст, проверь слова и повтори предложения вслух вместе с записью.</li>
+          <li>Закрой текст и перескажи услышанное в трёх предложениях. После этого открой ответы и проверь детали.</li>
+        </ol>
+        <ol lang="en"><li>What was wrong with the original routine?</li><li>What does the speaker do the next morning?</li><li>How will the speaker study next week?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">At the beginning of the week, I tried to write down every new word I heard. After two days, my list was already too long, and I couldn&#x27;t remember how to use most of the words. So I changed my routine. Now I choose three useful phrases from each recording and make up a sentence for each one. The next morning, I try to say those sentences again without looking at my notes. It takes less time, and I can actually use a few of the phrases in conversation. I&#x27;ll stick with this routine for another week.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>The list got too long and the words were hard to use.</li><li>The speaker repeats the sentences without notes.</li><li>The speaker will keep the new routine for another week.</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-06-25" data-minutes="25">
-          <span><strong>Аудирование <small>25 мин</small></strong>
-            <span class="instruction">Переслушай фрагмент, который дался труднее всего. Сначала без субтитров, затем с ними.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>What helped you understand more English this week?</strong></p>
+        <p>Затем вернись к записям 2–5 декабря. Вспомни восемь выражений и придумай четыре примера. Назови один приём, который оставишь на следующую неделю.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">At first, I … / I picked up … / Next week, I’ll stick with …</p>
+        <label for="2026-12-06-answer">Мой ответ</label>
+        <textarea id="2026-12-06-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
           <input type="checkbox" id="2026-12-06-15" data-minutes="15">
-          <span><strong>Свой ответ <small>15 мин</small></strong>
-            <span class="instruction">Сравни, что удалось понять с первого и второго раза. Сохрани две фразы, которые хочешь использовать на следующей неделе.</span>
-          </span>
+          Блок пройден
         </label>
+      </section>
     </details>
-    <details id="2026-12-07">
-      <summary><time datetime="2026-12-07">Пн 7.12</time><output>0 / 60 мин</output></summary>
-      
-        <label class="task">
+
+    <details class="lesson" id="2026-12-07">
+      <summary><time datetime="2026-12-07">Пн 7.12</time><strong>Метрики простыми словами</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения и закрой переводы рукой или прокруткой. Вставь выражения в предложения, затем открой ответы. Придумай по одному своему примеру для каждого выражения и произнеси их вслух. В конце попробуй восстановить все три выражения по памяти.</p>
+        <dl class="vocabulary">
+          <dt lang="en">flag</dt><dd>отметить как требующее внимания</dd><dt lang="en">catch</dt><dd>обнаружить</dd><dt lang="en">false alarm</dt><dd>ложное срабатывание</dd>
+        </dl>
+        <ol lang="en"><li>The filter ___ twenty emails yesterday.</li><li>It managed to ___ fifteen spam emails.</li><li>A normal email marked as spam is a ___.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>flagged</li><li>catch</li><li>false alarm</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-07-20" data-minutes="20">
-          <span><strong>Упражнения или чтение <small>20 мин</small></strong>
-            <span class="instruction">Grady → Core ML vocabulary → «Оценка качества модели». Выбери три термина.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Пн 7.12">
+          <source src="audio/2026-12-07.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-07.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Выбери два предложения и запиши их под диктовку, ставя паузу после каждого. Затем открой текст, проверь слова и повтори предложения вслух вместе с записью.</li>
+          <li>Закрой текст и перескажи услышанное в трёх предложениях. После этого открой ответы и проверь детали.</li>
+        </ol>
+        <ol lang="en"><li>How many flagged emails really were spam?</li><li>How many spam emails did the filter miss?</li><li>What might happen if the filter becomes less strict?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">Suppose a spam filter flags twenty emails, and fifteen of those emails really are spam. Its precision is fifteen out of twenty, or seventy-five percent. Now suppose there are thirty spam emails in the inbox altogether. The filter caught only fifteen of those thirty, so its recall is fifty percent. If we make the filter less strict, it might catch more spam, but it might also flag more normal emails. Which mistake matters more depends on the situation. Missing spam in a personal inbox may be annoying, but hiding an important work email can be much worse.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>Fifteen.</li><li>Fifteen out of the thirty spam emails.</li><li>It might catch more spam and flag more normal emails.</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-07-25" data-minutes="25">
-          <span><strong>Аудирование <small>25 мин</small></strong>
-            <span class="instruction">Послушай короткое объяснение знакомой темы, например precision и recall. Выпиши один пример.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Explain either precision or recall with an example from your own project.</strong></p>
+        <p>Назови числитель и знаменатель на своём примере. Проверь, что ясно, о какой группе объектов ты говоришь.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">We used … to measure … / Suppose the model flags … / In this case, …</p>
+        <label for="2026-12-07-answer">Мой ответ</label>
+        <textarea id="2026-12-07-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
           <input type="checkbox" id="2026-12-07-15" data-minutes="15">
-          <span><strong>Свой ответ <small>15 мин</small></strong>
-            <span class="instruction">Объясни одну знакомую метрику простыми словами и приведи пример из своего проекта.</span>
-          </span>
+          Блок пройден
         </label>
+      </section>
     </details>
-    <details id="2026-12-08">
-      <summary><time datetime="2026-12-08">Вт 8.12</time><output>0 / 60 мин</output></summary>
-      
-        <label class="task">
+
+    <details class="lesson" id="2026-12-08">
+      <summary><time datetime="2026-12-08">Вт 8.12</time><strong>Будний день и планы</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения и закрой переводы рукой или прокруткой. Вставь выражения в предложения, затем открой ответы. Придумай по одному своему примеру для каждого выражения и произнеси их вслух. В конце попробуй восстановить все три выражения по памяти.</p>
+        <dl class="vocabulary">
+          <dt lang="en">get the hang of</dt><dd>приноровиться</dd><dt lang="en">head home</dt><dd>отправиться домой</dd><dt lang="en">fit something in</dt><dd>найти для чего-то время в расписании</dd>
+        </dl>
+        <ol lang="en"><li>I usually ___ after my last class.</li><li>I can ___ ten minutes of reading before dinner.</li><li>After a few tries, I started to ___ it.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>head home</li><li>fit in</li><li>get the hang of</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-08-20" data-minutes="20">
-          <span><strong>Упражнения или чтение <small>20 мин</small></strong>
-            <span class="instruction">Вспомни фразы недели без конспекта. Подсмотри и добавь пропущенные.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Вт 8.12">
+          <source src="audio/2026-12-08.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-08.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Выбери два предложения и запиши их под диктовку, ставя паузу после каждого. Затем открой текст, проверь слова и повтори предложения вслух вместе с записью.</li>
+          <li>Закрой текст и перескажи услышанное в трёх предложениях. После этого открой ответы и проверь детали.</li>
+        </ol>
+        <ol lang="en"><li>When does the speaker listen now?</li><li>What happens if there is an evening class?</li><li>Which skill still feels easier?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">My weekdays used to feel rushed, so this month I changed one thing. Instead of studying late at night, I read on the train while I&#x27;m heading home. At first it was hard to concentrate, especially when I had to stand. Now I download a short recording before I leave work and listen to it on the train. At home, I spend a few minutes writing a summary. If I have an evening class, I fit that part in the next morning. I&#x27;m starting to get the hang of it, but I still find it easier to listen than to speak.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>On the train on the way home.</li><li>The speaker writes the summary the next morning.</li><li>Listening feels easier than speaking.</li></ol></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-08-25" data-minutes="25">
-          <span><strong>Аудирование <small>25 мин</small></strong>
-            <span class="instruction">Возьми новый фрагмент о работе или повседневной жизни. Запиши главную мысль и две детали.</span>
-          </span>
+          Блок пройден
         </label>
-        <label class="task">
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>What does a typical weekday look like for you?</strong></p>
+        <p>Повтори минутный ответ от 2 декабря. Сравни две версии по паузам, понятности и выражениям, которые вспомнил без подсказки.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">I usually … / On the way to …, I … / If I have time, I …</p>
+        <label for="2026-12-08-answer">Мой ответ</label>
+        <textarea id="2026-12-08-answer" rows="4" lang="en"></textarea>
+        <details class="reveal"><summary>Мой ответ от 2 декабря</summary><p id="first-answer" lang="en"></p></details>
+        <label class="completion">
           <input type="checkbox" id="2026-12-08-15" data-minutes="15">
-          <span><strong>Свой ответ <small>15 мин</small></strong>
-            <span class="instruction">Повтори ответ от 2.12 про обычный будний день. Сравни две версии по паузам, понятности и выражениям, которые смог вспомнить сам.</span>
-          </span>
+          Блок пройден
         </label>
+      </section>
     </details>
   </main>
   <script>
@@ -207,9 +475,9 @@
     const datePart = (type) => parts.find((part) => part.type === type).value;
     const date = [datePart("year"), datePart("month"), datePart("day")].join("-");
     const today = document.getElementById(date);
-    const first = document.querySelector("details");
+    const first = document.querySelector(".lesson");
     const selected = document.getElementById(location.hash.slice(1));
-    (selected?.matches("details") ? selected : today || first).open = true;
+    (selected?.matches(".lesson") ? selected : today || first).open = true;
 
     const todayLink = document.getElementById("today");
     if (today) {
@@ -218,7 +486,7 @@
     }
     todayLink.addEventListener("click", () => { (today || first).open = true; });
 
-    for (const day of document.querySelectorAll("details")) {
+    for (const day of document.querySelectorAll(".lesson")) {
       const tasks = [...day.querySelectorAll("input")];
       const output = day.querySelector("output");
 
@@ -248,6 +516,31 @@
       }
       updateMinutes();
     }
+
+    const firstAnswer = document.getElementById("2026-12-02-answer");
+    const reference = document.getElementById("first-answer");
+
+    for (const field of document.querySelectorAll("textarea")) {
+      const key = "english-daily:" + field.id;
+      try {
+        field.value = localStorage.getItem(key) || "";
+      } catch {
+        // Drafting remains available when storage is disabled.
+      }
+      field.addEventListener("input", () => {
+        try {
+          localStorage.setItem(key, field.value);
+        } catch {
+          // Keep the draft in the field for the current page view.
+        }
+      });
+    }
+
+    function showFirstAnswer() {
+      reference.textContent = firstAnswer.value.trim() || "Здесь появится письменный ответ от 2 декабря.";
+    }
+    firstAnswer.addEventListener("input", showFirstAnswer);
+    showFirstAnswer();
   </script>
 </body>
 </html>
