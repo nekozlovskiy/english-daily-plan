@@ -48,7 +48,7 @@
     .audio-note { font-size: .9rem; }
     .sentence-starters { color: #34574b; }
     textarea { display: block; box-sizing: border-box; width: 100%; padding: .6rem; margin-top: .3rem; font: inherit; color: inherit; border: 1px solid #76968a; border-radius: .5rem; resize: vertical; }
-    #first-answer { white-space: pre-wrap; overflow-wrap: anywhere; }
+    [data-answer-from] { white-space: pre-wrap; overflow-wrap: anywhere; }
 
     :focus-visible { outline: 3px solid #175941; outline-offset: 3px; }
   </style>
@@ -56,16 +56,19 @@
 <body>
   <main>
     <header>
-      <p>2–8 декабря 2026</p>
+      <p>2–15 декабря 2026</p>
       <h1>Английский каждый день</h1>
       <p>60 минут в день. Открой дату, пройди три блока и отмечай выполненное. Ответы и отметки сохраняются в этом браузере.</p>
       <nav aria-label="Быстрые ссылки">
         <a id="today" href="#2026-12-02">К занятиям</a>
 
+        <a href="#2026-12-02">2–8 декабря</a>
+        <a href="#2026-12-09">9–15 декабря</a>
       </nav>
     </header>
 
 
+    <h2>2–8 декабря</h2>
     <details class="lesson" id="2026-12-02">
       <summary><time datetime="2026-12-02">Ср 2.12</time><strong>Обычный будний день</strong><output>0 / 60 мин</output></summary>
 
@@ -457,9 +460,401 @@
         <p class="sentence-starters" lang="en">I usually … / On the way to …, I … / If I have time, I …</p>
         <label for="2026-12-08-answer">Мой ответ</label>
         <textarea id="2026-12-08-answer" rows="4" lang="en"></textarea>
-        <details class="reveal"><summary>Мой ответ от 2 декабря</summary><p id="first-answer" lang="en"></p></details>
+        <details class="reveal"><summary>Мой ответ от 2 декабря</summary><p data-answer-from="2026-12-02-answer" lang="en"></p></details>
         <label class="completion">
           <input type="checkbox" id="2026-12-08-15" data-minutes="15">
+          Блок пройден
+        </label>
+      </section>
+    </details>
+    <h2>9–15 декабря</h2>
+    <details class="lesson" id="2026-12-09">
+      <summary><time datetime="2026-12-09">Ср 9.12</time><strong>Договориться о встрече</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения. Подставь их в предложения, затем раскрой ответы и придумай три своих примера.</p>
+        <dl class="vocabulary">
+          <dt lang="en">are you free</dt><dd>ты свободен</dd><dt lang="en">work for me</dt><dd>подходить мне</dd><dt lang="en">push it back</dt><dd>перенести на более позднее время</dd>
+        </dl>
+        <ol lang="en"><li>___ to meet on Thursday?</li><li>Six o’clock would ___, but I can also meet later.</li><li>Can we ___ an hour?</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>Are you free</li><li>work for me</li><li>push it back</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-09-20" data-minutes="20">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Ср 9.12">
+          <source src="audio/2026-12-09.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-09.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Запиши два предложения под диктовку. Открой расшифровку, проверь их и повтори вслух вместе с записью.</li><li>Кратко перескажи услышанное и сверь ответы на вопросы.</li>
+        </ol>
+        <ol lang="en"><li>What time can the speaker reach the library?</li><li>Why does the speaker need to leave by eight?</li><li>Where else could they meet?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">Hi, Mia. Are you free to work on our class presentation on Thursday? I finish work at five, so I could get to the library by six. If six is too early, we can push it back to half past six. That still works for me, but I need to leave by eight to catch my train. I&#x27;d rather meet in person because we need to look at the same slides. If the library is full, there&#x27;s a quiet café across the street. Let me know what time works for you.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>By six.</li><li>To catch a train.</li><li>At the quiet café across the street.</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-09-25" data-minutes="25">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>How would you arrange a meeting when you and the other person have different schedules?</strong></p>
+        <p>Предложи время и место, объясни одно ограничение и дай запасной вариант. Сохрани этот ответ для 15 декабря.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">Are you free …? / If that is too early, … / Let me know what works for you.</p>
+        <label for="2026-12-09-answer">Мой ответ</label>
+        <textarea id="2026-12-09-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
+          <input type="checkbox" id="2026-12-09-15" data-minutes="15">
+          Блок пройден
+        </label>
+      </section>
+    </details>
+
+    <details class="lesson" id="2026-12-10">
+      <summary><time datetime="2026-12-10">Чт 10.12</time><strong>Пересказать объявление</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения. Подставь их в предложения, затем раскрой ответы и придумай три своих примера.</p>
+        <dl class="vocabulary">
+          <dt lang="en">be due</dt><dd>подлежать сдаче к сроку</dd><dt lang="en">take place</dt><dd>состояться</dd><dt lang="en">make up for</dt><dd>наверстать или компенсировать</dd>
+        </dl>
+        <ol lang="en"><li>The workshop will ___ online.</li><li>The assignment is ___ on Wednesday.</li><li>We’ll ___ the time we lost.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>take place</li><li>due</li><li>make up for</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-10-20" data-minutes="20">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Чт 10.12">
+          <source src="audio/2026-12-10.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-10.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Запиши два предложения под диктовку. Открой расшифровку, проверь их и повтори вслух вместе с записью.</li><li>Кратко перескажи услышанное и сверь ответы на вопросы.</li>
+        </ol>
+        <ol lang="en"><li>Why is the class moving online?</li><li>When is the assignment due?</li><li>What should students do if the upload fails?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">A quick update for everyone taking the evening course. Next week&#x27;s class will take place online because the main building is closed. We&#x27;ll start at seven as usual, and the link will be in the course calendar. Your short assignment is still due on Wednesday at noon. If you have trouble uploading it, email the instructor before the deadline. We&#x27;ll finish the online class fifteen minutes early. To make up for that time, I&#x27;ll open the next in-person class with an extra practice activity. Please pass the update on to anyone who missed today&#x27;s class.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>The main building is closed.</li><li>Wednesday at noon.</li><li>Email the instructor before the deadline.</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-10-25" data-minutes="25">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Send a short update to a classmate who missed this announcement.</strong></p>
+        <p>Включи способ проведения занятия, срок сдачи и действие на случай проблемы с загрузкой.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">The class will take place … / The assignment is due … / If you have trouble, …</p>
+        <label for="2026-12-10-answer">Мой ответ</label>
+        <textarea id="2026-12-10-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
+          <input type="checkbox" id="2026-12-10-15" data-minutes="15">
+          Блок пройден
+        </label>
+      </section>
+    </details>
+
+    <details class="lesson" id="2026-12-11">
+      <summary><time datetime="2026-12-11">Пт 11.12</time><strong>Объяснить опоздание</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения. Подставь их в предложения, затем раскрой ответы и придумай три своих примера.</p>
+        <dl class="vocabulary">
+          <dt lang="en">get held up</dt><dd>задержаться</dd><dt lang="en">be on my way</dt><dd>быть в пути</dd><dt lang="en">keep you posted</dt><dd>сообщать о том, как меняется ситуация</dd>
+        </dl>
+        <ol lang="en"><li>I ___ on the way to class yesterday.</li><li>I’m ___ now and should arrive soon.</li><li>I’ll ___ if anything changes.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>got held up</li><li>on my way</li><li>keep you posted</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-11-20" data-minutes="20">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Пт 11.12">
+          <source src="audio/2026-12-11.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-11.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Запиши два предложения под диктовку. Открой расшифровку, проверь их и повтори вслух вместе с записью.</li><li>Кратко перескажи услышанное и сверь ответы на вопросы.</li>
+        </ol>
+        <ol lang="en"><li>Why did the speaker switch to a bus?</li><li>When does the speaker expect to arrive?</li><li>Where can Sam find the notes?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">Hi, Sam. I got held up on the way to our meeting. The train stopped for several minutes, and then everyone had to get off at the next station. I&#x27;m on my way now, but my bus won&#x27;t reach your office until about a quarter past ten. Could you start with the first item without me? The notes are in the shared folder, and the file is called Monday Agenda. I&#x27;ll message you again if the traffic gets worse. I&#x27;m sorry for the delay and I&#x27;ll join as soon as I arrive.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>Everyone had to get off the train.</li><li>Around a quarter past ten.</li><li>In the shared folder, in the file called Monday Agenda.</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-11-25" data-minutes="25">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Leave a short message explaining that you will be late.</strong></p>
+        <p>Укажи причину кратко, назови ожидаемое время и предложи, чем собеседник может заняться до твоего прихода.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">I got held up … / I expect to arrive … / Could you start …?</p>
+        <label for="2026-12-11-answer">Мой ответ</label>
+        <textarea id="2026-12-11-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
+          <input type="checkbox" id="2026-12-11-15" data-minutes="15">
+          Блок пройден
+        </label>
+      </section>
+    </details>
+
+    <details class="lesson" id="2026-12-12">
+      <summary><time datetime="2026-12-12">Сб 12.12</time><strong>Сравнить два варианта</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения. Подставь их в предложения, затем раскрой ответы и придумай три своих примера.</p>
+        <dl class="vocabulary">
+          <dt lang="en">trade-off</dt><dd>компромисс между преимуществами и недостатками</dd><dt lang="en">within walking distance</dt><dd>в пешей доступности</dd><dt lang="en">go with</dt><dd>выбрать</dd>
+        </dl>
+        <ol lang="en"><li>The café is ___ of campus.</li><li>There’s a ___ between convenience and quiet.</li><li>For our presentations, I’d ___ the library.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>within walking distance</li><li>trade-off</li><li>go with</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-12-20" data-minutes="20">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Сб 12.12">
+          <source src="audio/2026-12-12.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-12.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Запиши два предложения под диктовку. Открой расшифровку, проверь их и повтори вслух вместе с записью.</li><li>Кратко перескажи услышанное и сверь ответы на вопросы.</li>
+        </ol>
+        <ol lang="en"><li>Why might the café be a poor choice after lunch?</li><li>How much does the library room cost for the group?</li><li>Why would the speaker choose the library for presentations?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">We found two places for our study group. The first is a café within walking distance of campus. It&#x27;s free to use if everyone buys a drink, but it gets noisy after lunch. The second is a small meeting room at the library. It costs ten pounds for the group and takes fifteen minutes to reach by bus. The trade-off is convenience against quiet. For a short catch-up, I&#x27;d choose the café. For our practice presentations, I&#x27;d go with the library because each person needs to speak without interruptions. We could book it for just one hour to keep the cost down.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>It gets noisy.</li><li>Ten pounds.</li><li>People can speak without interruptions.</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-12-25" data-minutes="25">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Compare two places where you could study and recommend one for a specific activity.</strong></p>
+        <p>Назови по одному преимуществу каждого места и объясни выбор для конкретной задачи.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">The advantage of … is … / The trade-off is … / I’d go with … because …</p>
+        <label for="2026-12-12-answer">Мой ответ</label>
+        <textarea id="2026-12-12-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
+          <input type="checkbox" id="2026-12-12-15" data-minutes="15">
+          Блок пройден
+        </label>
+      </section>
+    </details>
+
+    <details class="lesson" id="2026-12-13">
+      <summary><time datetime="2026-12-13">Вс 13.12</time><strong>Уточнить требования</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения. Подставь их в предложения, затем раскрой ответы и придумай три своих примера.</p>
+        <dl class="vocabulary">
+          <dt lang="en">just to confirm</dt><dd>хочу убедиться</dd><dt lang="en">be expected to</dt><dd>от кого-то ожидают, что он сделает</dd><dt lang="en">include</dt><dd>включать</dd>
+        </dl>
+        <ol lang="en"><li>___, do you need the full report?</li><li>Are we ___ send it by noon?</li><li>Please ___ a short summary.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>Just to confirm</li><li>expected to</li><li>include</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-13-20" data-minutes="20">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Вс 13.12">
+          <source src="audio/2026-12-13.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-13.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Запиши два предложения под диктовку. Открой расшифровку, проверь их и повтори вслух вместе с записью.</li><li>Кратко перескажи услышанное и сверь ответы на вопросы.</li>
+        </ol>
+        <ol lang="en"><li>What is unclear about Friday?</li><li>Why is the last chart taking longer?</li><li>What does the speaker offer to send on Friday?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">Hi, Jordan. Just to confirm, are we expected to send the full report on Friday or only a draft? I read the message again, and it says to include a summary, but it doesn&#x27;t mention the charts. I can finish the summary and the first two charts by Friday. The last chart needs data from another team, and they won&#x27;t send it until Monday. Would a draft with a note about the missing data be enough for Friday? If you need the full report, could we agree on a new date for the last chart?</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>Whether the full report or only a draft is due.</li><li>Another team&#x27;s data won&#x27;t arrive until Monday.</li><li>A draft with a note about the missing data.</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-13-25" data-minutes="25">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Write a message to clarify what you need to deliver for a project.</strong></p>
+        <p>Задай два точных вопроса и предложи, что можешь сдать к указанному сроку.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">Just to confirm … / Are we expected to …? / Would … be enough?</p>
+        <label for="2026-12-13-answer">Мой ответ</label>
+        <textarea id="2026-12-13-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
+          <input type="checkbox" id="2026-12-13-15" data-minutes="15">
+          Блок пройден
+        </label>
+      </section>
+    </details>
+
+    <details class="lesson" id="2026-12-14">
+      <summary><time datetime="2026-12-14">Пн 14.12</time><strong>Предложить решение</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения. Подставь их в предложения, затем раскрой ответы и придумай три своих примера.</p>
+        <dl class="vocabulary">
+          <dt lang="en">run into</dt><dd>столкнуться с трудностью</dd><dt lang="en">in the meantime</dt><dd>тем временем</dd><dt lang="en">try out</dt><dd>опробовать</dd>
+        </dl>
+        <ol lang="en"><li>We keep ___ the same problem.</li><li>___, keep a copy of the old slides.</li><li>Let’s ___ the new setup this week.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>running into</li><li>In the meantime</li><li>try out</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-14-20" data-minutes="20">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Пн 14.12">
+          <source src="audio/2026-12-14.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-14.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Запиши два предложения под диктовку. Открой расшифровку, проверь их и повтори вслух вместе с записью.</li><li>Кратко перескажи услышанное и сверь ответы на вопросы.</li>
+        </ol>
+        <ol lang="en"><li>What problem does the group have?</li><li>Why will the group keep the old copies?</li><li>When will the group try the new setup?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">Our study group keeps running into the same problem. People make changes to different copies of the slides, and then nobody knows which file is current. I suggest we use one shared file and give everyone access to it. In the meantime, let&#x27;s keep the existing copies in a folder called Old Versions, so we can recover anything we need. We can try out the new setup during this week&#x27;s practice session. If anyone has trouble opening the shared file, we&#x27;ll fix the permissions before the next meeting. I&#x27;ll send the link this afternoon.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>People edit different copies and lose track of the current file.</li><li>To recover anything they need.</li><li>During this week&#x27;s practice session.</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-14-25" data-minutes="25">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>Suggest a practical fix for a small problem in your class or team.</strong></p>
+        <p>Назови проблему, одно действие и способ проверить его на следующем занятии или встрече.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">We keep running into … / I suggest we … / We can try it out …</p>
+        <label for="2026-12-14-answer">Мой ответ</label>
+        <textarea id="2026-12-14-answer" rows="4" lang="en"></textarea>
+
+        <label class="completion">
+          <input type="checkbox" id="2026-12-14-15" data-minutes="15">
+          Блок пройден
+        </label>
+      </section>
+    </details>
+
+    <details class="lesson" id="2026-12-15">
+      <summary><time datetime="2026-12-15">Вт 15.12</time><strong>Подвести итоги и снова договориться о встрече</strong><output>0 / 60 мин</output></summary>
+
+      <section class="lesson-block">
+        <h3>Выражения и упражнение <small>20 мин</small></h3>
+
+        <p>Прочитай выражения. Подставь их в предложения, затем раскрой ответы и придумай три своих примера.</p>
+        <dl class="vocabulary">
+          <dt lang="en">follow up</dt><dd>вернуться к вопросу</dd><dt lang="en">sort out</dt><dd>разобраться или уладить</dd><dt lang="en">pencil in</dt><dd>предварительно запланировать</dd>
+        </dl>
+        <ol lang="en"><li>I’m writing to ___ on our plans.</li><li>We still need to ___ the location.</li><li>Let’s ___ Tuesday evening.</li></ol>
+        <details class="reveal"><summary>Ответы к упражнению</summary><ol lang="en"><li>follow up</li><li>sort out</li><li>pencil in</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-15-20" data-minutes="20">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Аудирование <small>25 мин</small></h3>
+
+        <audio controls preload="none" aria-label="Аудио к занятию Вт 15.12">
+          <source src="audio/2026-12-15.wav" type="audio/wav">
+        </audio>
+        <p class="audio-note">Учебная озвучка. <a href="audio/2026-12-15.wav" download>Скачать аудио</a></p>
+        <ol>
+          <li>Послушай запись целиком и сформулируй её главную мысль.</li>
+          <li>Послушай ещё раз с паузами и ответь на три вопроса.</li>
+          <li>Запиши два предложения под диктовку. Открой расшифровку, проверь их и повтори вслух вместе с записью.</li><li>Кратко перескажи услышанное и сверь ответы на вопросы.</li>
+        </ol>
+        <ol lang="en"><li>Who will bring the notes?</li><li>What is the backup plan?</li><li>When does the speaker want an answer?</li></ol>
+        <details class="reveal"><summary>Текст записи</summary><p lang="en">Hi, Ben. I&#x27;m following up on our plans for next week. We need to sort out two things before we meet: who will bring the notes and where we can work. I&#x27;ve asked Kim to bring the notes, and she said yes. Could we pencil in Tuesday at seven in the library? If the room is booked, we could meet online at the same time. I&#x27;d like us to spend the first ten minutes checking the slides and the rest of the meeting practising. Let me know by Monday evening so I can tell everyone the final plan.</p></details>
+        <details class="reveal"><summary>Ответы на вопросы</summary><ol lang="en"><li>Kim.</li><li>Meet online at the same time.</li><li>By Monday evening.</li></ol></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-15-25" data-minutes="25">
+          Блок пройден
+        </label>
+      </section>
+
+      <section class="lesson-block">
+        <h3>Свой ответ <small>15 мин</small></h3>
+
+        <p lang="en"><strong>How would you arrange a meeting when you and the other person have different schedules?</strong></p>
+        <p>Сначала ответь на вопрос от 9 декабря по памяти. Затем открой первый черновик и сравни, как ты предложил время, объяснил ограничение и дал запасной вариант.</p>
+        <p>Ответь вслух или напиши 5–6 предложений. Затем перечитай или повтори ответ, используя хотя бы два выражения дня.</p>
+        <p class="sentence-starters" lang="en">Could we pencil in …? / If that doesn’t work, … / Let me know by …</p>
+        <label for="2026-12-15-answer">Мой ответ</label>
+        <textarea id="2026-12-15-answer" rows="4" lang="en"></textarea>
+        <details class="reveal"><summary>Мой ответ от 9 декабря</summary><p data-answer-from="2026-12-09-answer" lang="en"></p></details>
+        <label class="completion">
+          <input type="checkbox" id="2026-12-15-15" data-minutes="15">
           Блок пройден
         </label>
       </section>
@@ -476,8 +871,15 @@
     const date = [datePart("year"), datePart("month"), datePart("day")].join("-");
     const today = document.getElementById(date);
     const first = document.querySelector(".lesson");
-    const selected = document.getElementById(location.hash.slice(1));
-    (selected?.matches(".lesson") ? selected : today || first).open = true;
+    function openLessonFromHash() {
+      const selected = document.getElementById(location.hash.slice(1));
+      if (!selected?.matches(".lesson")) return false;
+      selected.open = true;
+      return true;
+    }
+
+    if (!openLessonFromHash()) (today || first).open = true;
+    window.addEventListener("hashchange", openLessonFromHash);
 
     const todayLink = document.getElementById("today");
     if (today) {
@@ -517,9 +919,6 @@
       updateMinutes();
     }
 
-    const firstAnswer = document.getElementById("2026-12-02-answer");
-    const reference = document.getElementById("first-answer");
-
     for (const field of document.querySelectorAll("textarea")) {
       const key = "english-daily:" + field.id;
       try {
@@ -536,11 +935,15 @@
       });
     }
 
-    function showFirstAnswer() {
-      reference.textContent = firstAnswer.value.trim() || "Здесь появится письменный ответ от 2 декабря.";
+    for (const reference of document.querySelectorAll("[data-answer-from]")) {
+      const firstAnswer = document.getElementById(reference.dataset.answerFrom);
+      if (!firstAnswer) continue;
+      function showFirstAnswer() {
+        reference.textContent = firstAnswer.value.trim() || "Здесь появится письменный ответ первого дня этой недели.";
+      }
+      firstAnswer.addEventListener("input", showFirstAnswer);
+      showFirstAnswer();
     }
-    firstAnswer.addEventListener("input", showFirstAnswer);
-    showFirstAnswer();
   </script>
 </body>
 </html>
